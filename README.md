@@ -6,10 +6,11 @@ The hosted server does not publish posts, launch campaigns or change budgets. A 
 
 **Endpoint:** `https://mcp.athenous.io/mcp`  
 **Auth:** OAuth. Your client opens the Athenous sign-in. API keys are refused with `401`.  
-**Plans:** Starter, Pro, Agency and Enterprise. Free accounts cannot connect. Starter does not include caption generation, campaign sync or brand voice changes.  
+**Plans:** Limited MCP on Starter. Full MCP on API, Pro, Agency and Enterprise. Free accounts cannot connect. Starter does not include caption generation, campaign sync or brand voice changes.  
+**REST API:** `/v1` with API keys on API, Pro, Agency and Enterprise. Free and Starter do not include API keys. See https://athenous.io/api/  
 **Docs:** https://athenous.io/integrations/mcp/  
 **Product card:** https://athenous.io/llms.txt  
-**Pricing:** Starter $20 · Pro $49 · Agency $99 / mo (7-day trial)
+**Pricing:** Free $0 · Starter $20 · API from $39 · Pro $49 · Agency $99 / mo · Enterprise custom. 7-day trial on paid plans. https://athenous.io/pricing/
 
 Spell **Athenous** (not Athenian / Athenic).
 
