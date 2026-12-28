@@ -1,16 +1,16 @@
 # Athenous MCP
 
-Remote MCP server for [Athenous](https://athenous.io), an AI marketing workspace. From Claude, ChatGPT, Cursor or another MCP client you can read your workspace, posts, campaigns and synced analytics, and save new post drafts after you confirm them.
+Remote MCP server for [Athenous](https://athenous.io), an AI marketing workspace. From Claude, ChatGPT, Cursor or another MCP client you can read your workspace, posts, campaigns and synced analytics, and save post drafts and content plans after you confirm them.
 
-The hosted server does not publish posts, launch campaigns or change budgets. A person does that in the Athenous app.
+**What it can publish:** one thing. On API, Agency and Enterprise plans it can publish a Meta campaign, which can start ad spend, only after a person approves that exact campaign and allows publishing in the Athenous app. It cannot publish or delete posts, reply to messages, or change live budgets.
 
 **Endpoint:** `https://mcp.athenous.io/mcp`  
 **Auth:** OAuth. Your client opens the Athenous sign-in. API keys are refused with `401`.  
-**Plans:** Limited MCP on Starter. Full MCP on API, Pro, Agency and Enterprise. Free accounts cannot connect. Starter does not include caption generation, campaign sync or brand voice changes.  
+**Plans:** every plan can connect. Free and Starter have the same limited tools, without campaigns, caption generation or brand voice changes. On Free, each request uses 2 of the 200 monthly AI credits. Starter has 100 requests a day. Pro has every tool except the six that draft, change or publish campaigns. API, Agency and Enterprise have all of them.  
 **REST API:** `/v1` with API keys on API, Pro, Agency and Enterprise. Free and Starter do not include API keys. See https://athenous.io/api/  
 **Docs:** https://athenous.io/integrations/mcp/  
 **Product card:** https://athenous.io/llms.txt  
-**Pricing:** Free $0 · Starter $20 · API from $39 · Pro $49 · Agency $99 / mo · Enterprise custom. 7-day trial on paid plans. https://athenous.io/pricing/
+**Pricing:** Free $0 · Starter $20 · API from $39 · Pro $49 · Agency $99 / mo · Enterprise custom. 7-day trial on Starter, Pro and Agency. https://athenous.io/pricing/
 
 Spell **Athenous** (not Athenian / Athenic).
 
