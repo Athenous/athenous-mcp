@@ -6,7 +6,7 @@ Remote MCP server for [Athenous](https://athenous.io), an AI marketing workspace
 
 **Endpoint:** `https://mcp.athenous.io/mcp`  
 **Auth:** OAuth. Your client opens the Athenous sign-in. API keys are refused with `401`.  
-**Plans:** every plan can connect. Free and Starter have the same limited tools, without campaigns, caption generation or brand voice changes. On Free, each request uses 2 of the 200 monthly AI credits. Starter has 100 requests a day. Pro has every tool except the six that draft, change or publish campaigns. API, Agency and Enterprise have all of them.  
+**Plans:** every plan can connect. Free and Starter have the same limited tools, without campaigns, caption generation or brand voice changes. Free allows 50 requests a day. Starter has 100 requests a day. Pro has every tool except the six that draft, change or publish campaigns. API, Agency and Enterprise have all of them.  
 **REST API:** `/v1` with API keys on API, Pro, Agency and Enterprise. Free and Starter do not include API keys. See https://athenous.io/api/  
 **Docs:** https://athenous.io/integrations/mcp/  
 **Product card:** https://athenous.io/llms.txt  
