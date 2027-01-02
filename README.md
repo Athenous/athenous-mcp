@@ -43,3 +43,7 @@ Choose Connect or Sign in when the client asks, pick one workspace, and approve 
 If you set this up earlier with an `Authorization` or `X-Api-Key` header, remove the header. With the header in place, some clients report a failed connection instead of opening the sign-in.
 
 Health (no sign-in): `GET https://mcp.athenous.io/health`
+
+## Privacy
+
+See the [Athenous privacy policy](https://athenous.io/privacy-policy/).
